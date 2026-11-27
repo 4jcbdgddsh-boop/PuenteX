@@ -1,0 +1,6 @@
+{
+  "name": "Xbox2PC — Traductor y Emulador de Xbox a PC",
+  "description": "Herramienta de PC que analiza carpetas y ejecutables de Xbox (.xbe, .xex, .xvd) y traduce sus componentes y APIs para ejecutarlos en Windows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
